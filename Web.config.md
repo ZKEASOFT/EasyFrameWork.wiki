@@ -2,8 +2,8 @@
 ## DataBase 数据库选择
     <appSettings>      
       <add key="DataBase" value="Jet" /> <!--Access 2003-->
-      <!--<add key="DataBase" value="Ace"/> <!--Access 2007-->
-      <add key="DataBase" value="SQL"/>-->
+      <add key="DataBase" value="Ace"/> <!--Access 2007-->
+      <add key="DataBase" value="SQL"/>
     </appSettings>
 ## ConnectionString 连接字符串
     <connectionStrings>
