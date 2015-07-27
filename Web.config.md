@@ -7,7 +7,7 @@
     </appSettings>
 ## ConnectionString 连接字符串
     <connectionStrings>
-      <add name="Easy" connectionString="App_Data/Database.mdb" /> <!--可使用绝对路径-->
+      <add name="Easy" connectionString="App_Data/Database.mdb" />
     </connectionStrings>
 # Views > Web.config 使用 Easy.Web.Page.ViewPage
     <pages pageBaseType="Easy.Web.Page.ViewPage">
