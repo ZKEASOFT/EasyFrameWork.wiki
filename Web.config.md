@@ -9,7 +9,8 @@
     <connectionStrings>
       <add name="Easy" connectionString="App_Data/Database.mdb" />
     </connectionStrings>
-# Views > Web.config 使用 Easy.Web.Page.ViewPage
+# Views > Web.config
+## 使用 Easy.Web.Page.ViewPage
     <pages pageBaseType="Easy.Web.Page.ViewPage">
       <namespaces>
         <add namespace="System.Web.Mvc" />
