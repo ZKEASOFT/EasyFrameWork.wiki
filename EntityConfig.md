@@ -9,13 +9,13 @@
 
     class ExampleMetaData : DataViewMetaData<Example>
     {
-
+        //数据库配置
         protected override void DataConfigure()
         {
             DataTable("Example");
             DataConfig(m => m.Id).AsIncreasePrimaryKey();
         }
-
+        //视图配置
         protected override void ViewConfigure()
         {
             ViewConfig(m => m.Id).AsHidden();
