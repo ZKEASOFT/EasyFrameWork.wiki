@@ -15,7 +15,8 @@
             AutofacContainerBuilder.RegisterType<T>().As<IT>();
         }
     }
-## TaskManager 用于执行启动时的任务，需要实现 IStartTask 接口
+## TaskManager
+### 用于执行启动时的任务，需要实现 IStartTask 接口
     public override void Application_StartUp()
     {
         TaskManager.Include<IStartTask>();
