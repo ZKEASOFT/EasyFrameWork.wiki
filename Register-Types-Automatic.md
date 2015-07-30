@@ -1,5 +1,5 @@
 # IDependency
-所有继承自IDependency的类型都会被自动注册 <Interface,Type>
+所有继承自IDependency的类型都会被自动注册 Interface+Type
 ***
 
 ### Service
@@ -9,7 +9,7 @@
 ***
 
 # IEntity
-所有继承自IEntity的类型都会被自动注册 <Type>
+所有继承自IEntity的类型都会被自动注册 Type
 ***
 
 # IFreeDependency
