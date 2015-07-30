@@ -3,7 +3,7 @@
 ***
 
 ### Service
-    IService，IServiceBase<T>，ServiceBase<T>
+    IService<T>，ServiceBase<T>
 ### Repository
     IRepository<T>，RepositoryBase<T>
 ***
