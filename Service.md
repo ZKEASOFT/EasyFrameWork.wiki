@@ -1,5 +1,5 @@
 # Service
-    public interface IExampleService : IServiceBase<Example>
+    public interface IExampleService : IService<Example>
     {
     }
     public class ExampleService : ServiceBase<Example>, IExampleService
