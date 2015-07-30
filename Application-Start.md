@@ -26,7 +26,7 @@
 ### Autofac/Unity MVC 程序都可用 ContainerAdapter 注册
     public override void Application_StartUp()
     {
-        ContainerAdapter.RegisterType<Interface, Type>()
+        ContainerAdapter.RegisterType<Interface, Type>(DependencyLifeTime.PerRequest)
             .RegisterType<Interface, Type>();
     }
 ### Dependency Lifetime 实例生命周期
