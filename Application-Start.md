@@ -32,4 +32,4 @@
 ### Dependency Lifetime 实例生命周期
     DependencyLifeTime.PerDependency; 每次初始化一个实例 （默认）
     DependencyLifeTime.SingleInstance; 单例
-    DependencyLifeTime.PerRequest; 每次请求初始化一个实例
+    DependencyLifeTime.PerRequest; 每次http请求初始化一个实例
