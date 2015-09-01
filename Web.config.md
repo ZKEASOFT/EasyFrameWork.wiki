@@ -3,7 +3,9 @@
     <appSettings>      
       <add key="DataBase" value="Jet" /> <!--Access 2003-->
       <add key="DataBase" value="Ace"/> <!--Access 2007-->
-      <add key="DataBase" value="SQL"/>
+      <add key="DataBase" value="SQL"/> <!--MSSQL2015 and latter-->
+      <add key="DataBase" value="SqlEarly" /> <!--before MSSQL2015-->
+      <add key="DataBase" value="MySql" /> <!--MySql-->
     </appSettings>
 ## ConnectionString 连接字符串
     <connectionStrings>
